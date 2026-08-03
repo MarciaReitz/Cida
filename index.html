@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cida Silva — Da Casinha de Sapê à Cidade Grande | Lançamento 28 de junho</title>
+<meta name="description" content="Novo livro da psicóloga e autora best-seller Maria Aparecida Pereira Silva (Cida). 'Da Casinha de Sapê à Cidade Grande — A Travessia de Lili'. Lançamento dia 28.">
+<meta property="og:title" content="Da Casinha de Sapê à Cidade Grande — A Travessia de Lili">
+<meta property="og:description" content="O novo livro da autora best-seller Cida Silva. Lançamento dia 28 de junho.">
+<meta property="og:image" content="assets/livro2.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --musgo:#5B7C99;        /* azul sereno - cor principal */
+    --musgo-claro:#7c98b0;
+    --profundo:#2F4858;     /* azul petróleo escuro */
+    --bege:#EDE4D3;         /* areia */
+    --terra:#B08160;        /* terracota suave - acento */
+    --offwhite:#FAF7F1;
+    --escuro:#2C2C2C;
+    --sombra:0 10px 40px rgba(44,44,44,.12);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',sans-serif;
+    color:var(--escuro);
+    background:var(--offwhite);
+    line-height:1.65;
+    font-weight:400;
+    overflow-x:hidden;
+  }
+  h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.18;font-weight:600}
+  .serif{font-family:'Playfair Display',serif}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  .center{text-align:center}
+
+  /* Botões */
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:16px 30px;border-radius:50px;
+    font-weight:600;font-size:1.02rem;text-decoration:none;
+    transition:transform .2s ease, box-shadow .2s ease;
+    cursor:pointer;border:none;line-height:1.2;
+  }
+  .btn:hover{transform:translateY(-3px)}
+  .btn-wpp{background:#25D366;color:#fff;box-shadow:0 8px 24px rgba(37,211,102,.35)}
+  .btn-wpp:hover{box-shadow:0 12px 30px rgba(37,211,102,.45)}
+  .btn-amazon{background:var(--terra);color:#fff;box-shadow:0 8px 24px rgba(176,129,96,.35)}
+  .btn-musgo{background:var(--musgo);color:#fff;box-shadow:0 8px 24px rgba(91,124,153,.35)}
+  .btn-outline{background:transparent;color:var(--musgo);border:2px solid var(--musgo)}
+  .btn svg{width:20px;height:20px;flex:none}
+
+  /* HERO */
+  .hero{background:var(--bege);position:relative}
+  .hero-intro{max-width:840px;margin:0 auto;text-align:center;padding:56px 24px 36px}
+  .hero-intro .badge{
+    display:inline-block;background:rgba(91,124,153,.14);color:var(--musgo);
+    padding:7px 16px;border-radius:50px;font-size:.74rem;font-weight:600;
+    letter-spacing:.6px;text-transform:uppercase;margin-bottom:20px;
+  }
+  .hero-intro h1{font-size:2.7rem;color:var(--escuro);margin-bottom:6px}
+  .hero-intro .hm-sub{font-size:1.7rem;color:var(--musgo);margin-bottom:20px}
+  .hero-intro .hm-lead{font-size:1.08rem;color:#4a4a44;max-width:640px;margin:0 auto}
+  .hero-banner{width:100%;line-height:0}
+  .hero-banner img{width:100%;height:auto;display:block}
+  .hero-cta-bar{
+    background:linear-gradient(135deg,var(--musgo) 0%, #2F4858 100%);
+    padding:22px 0;
+  }
+  .hero-cta-bar .wrap{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:20px;flex-wrap:wrap;
+  }
+  .lancamento{
+    display:inline-flex;align-items:center;gap:10px;
+    color:#fff;font-weight:500;font-size:1.05rem;
+  }
+  .lancamento .dia{font-family:'Playfair Display',serif;font-size:1.35rem;color:#d8c79c}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px}
+  .hero-cta-bar .btn-amazon{background:var(--bege);color:var(--terra)}
+
+  /* Seções */
+  section{padding:80px 0}
+  .eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.8rem;font-weight:600;color:var(--terra);margin-bottom:12px}
+  h2.titulo{font-size:2.3rem;color:var(--escuro);margin-bottom:18px}
+
+  /* Sobre */
+  .sobre{background:var(--offwhite)}
+  .sobre-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+  .sobre-foto{width:100%;border-radius:20px;box-shadow:var(--sombra)}
+  .sobre p{margin-bottom:16px;font-size:1.05rem;color:#4a4a44}
+  .sobre p strong{color:var(--musgo)}
+
+  /* Livro destaque (livro 2) */
+  .livro2{background:linear-gradient(135deg,var(--musgo) 0%, #2F4858 100%);color:#fff}
+  .livro2-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
+  .livro2 .capa{width:100%;max-width:340px;border-radius:12px;box-shadow:0 20px 50px rgba(0,0,0,.4);margin:0 auto;display:block;transform:rotate(-2deg)}
+  .livro2 .eyebrow{color:#d8c79c}
+  .livro2 h2{color:#fff;font-size:2.4rem;margin-bottom:6px}
+  .livro2 .sub{font-style:italic;font-family:'Playfair Display',serif;font-size:1.4rem;color:#d8c79c;margin-bottom:22px}
+  .livro2 p{color:rgba(255,255,255,.9);font-size:1.06rem;margin-bottom:18px}
+  .livro2 .frase{border-left:3px solid #d8c79c;padding-left:18px;font-family:'Playfair Display',serif;font-style:italic;font-size:1.2rem;margin:24px 0;color:#fff}
+
+  /* Dores */
+  .dores{background:var(--bege)}
+  .dores-list{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:36px;max-width:900px;margin-left:auto;margin-right:auto}
+  .dor{background:#fff;border-radius:14px;padding:22px 24px;display:flex;gap:14px;align-items:flex-start;box-shadow:0 4px 16px rgba(44,44,44,.06)}
+  .dor .check{color:var(--musgo);font-size:1.3rem;flex:none;margin-top:-2px}
+  .dor p{font-size:1rem;color:#4a4a44}
+  .dores .fechamento{text-align:center;margin-top:36px;font-size:1.25rem;font-family:'Playfair Display',serif;color:var(--terra)}
+
+  /* Transformação */
+  .transf{background:var(--offwhite)}
+  .transf-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:40px}
+  .card{background:#fff;border-radius:16px;padding:30px;box-shadow:var(--sombra);border-top:4px solid var(--musgo)}
+  .card .icon{width:48px;height:48px;border-radius:12px;background:var(--bege);display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:16px}
+  .card h3{font-size:1.25rem;color:var(--musgo);margin-bottom:8px}
+  .card p{color:#555;font-size:.98rem}
+
+  /* Livro 1 / autoridade */
+  .livro1{background:var(--bege)}
+  .livro1-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+  .livro1 .capa{width:100%;max-width:300px;border-radius:10px;box-shadow:var(--sombra);margin:0 auto;display:block}
+  .livro1 .eyebrow{color:var(--terra)}
+  .livro1 h2{font-size:2.1rem}
+  .livro1 p{font-size:1.05rem;color:#4a4a44;margin-bottom:18px}
+
+  /* Depoimentos */
+  .depo{background:var(--musgo);color:#fff}
+  .depo h2{color:#fff;text-align:center;margin-bottom:48px}
+  .depo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .depo-card{background:rgba(255,255,255,.08);border-radius:16px;padding:30px;backdrop-filter:blur(4px)}
+  .depo-card .aspas{font-family:'Playfair Display',serif;font-size:3rem;line-height:.5;color:#d8c79c;display:block;margin-bottom:12px}
+  .depo-card p{font-style:italic;font-size:1.05rem;margin-bottom:16px;color:rgba(255,255,255,.95)}
+  .depo-card .autor{font-weight:600;color:#d8c79c;font-size:.92rem}
+
+  /* CTA final */
+  .final{background:linear-gradient(135deg,var(--terra) 0%, #8a5e42 100%);color:#fff;text-align:center}
+  .final h2{color:#fff;font-size:2.4rem;margin-bottom:18px}
+  .final p{font-size:1.15rem;color:rgba(255,255,255,.92);max-width:600px;margin:0 auto 34px}
+  .final .final-cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+  .final .btn-outline{color:#fff;border-color:#fff}
+
+  /* Rodapé */
+  footer{background:var(--escuro);color:#cfcfcf;padding:48px 0;text-align:center}
+  footer .nome{font-family:'Playfair Display',serif;font-size:1.4rem;color:#fff;margin-bottom:8px}
+  footer .cargo{font-size:.92rem;margin-bottom:16px}
+  footer a{color:#d8c79c;text-decoration:none}
+  footer .insta{display:inline-flex;align-items:center;gap:8px;margin-top:8px}
+
+  /* WhatsApp flutuante */
+  .wpp-float{
+    position:fixed;bottom:24px;right:24px;z-index:99;
+    width:60px;height:60px;border-radius:50%;background:#25D366;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 8px 24px rgba(37,211,102,.5);
+    transition:transform .2s;
+  }
+  .wpp-float:hover{transform:scale(1.08)}
+  .wpp-float svg{width:32px;height:32px}
+
+  /* Responsivo */
+  @media(max-width:860px){
+    .hero-intro{padding:40px 24px 28px}
+    .hero-intro h1{font-size:1.9rem}
+    .hero-intro .hm-sub{font-size:1.4rem}
+    .hero-cta-bar .wrap{flex-direction:column;align-items:stretch;text-align:center}
+    .hero-cta-bar .lancamento{justify-content:center}
+    .hero-cta-bar .hero-cta{justify-content:center}
+    .hero-cta-bar .btn{justify-content:center}
+    .sobre-grid,.livro2-grid,.livro1-grid{grid-template-columns:1fr;gap:36px}
+    .sobre-foto{max-width:340px;margin:0 auto;display:block}
+    .livro1-grid .livro1-texto{order:2}
+    .dores-list,.transf-grid,.depo-grid{grid-template-columns:1fr}
+    h2.titulo,.livro2 h2,.final h2{font-size:1.9rem}
+    section{padding:60px 0}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== HERO ===== -->
+<header class="hero">
+  <div class="hero-intro">
+    <span class="badge">Psicóloga Clínica · Psicoterapeuta Sistêmica</span>
+    <h1>Para quem sente que é hora de mudar.</h1>
+    <p class="hm-sub serif"><em>E para quem nunca deixou de sonhar.</em></p>
+    <p class="hm-lead">Do despertar da consciência à coragem de recomeçar. Do interior da casinha de sapê à imensidão da cidade grande. <strong>Histórias que acolhem, inspiram e transformam.</strong></p>
+  </div>
+  <div class="hero-banner">
+    <picture>
+      <source media="(max-width:860px)" srcset="assets/hero-vf-mobile.jpg">
+      <img src="assets/hero-vf.jpg" alt="Dra. Maria Aparecida (Cida) Silva em seu consultório, com seus dois livros" width="1536" height="1024">
+    </picture>
+  </div>
+  <div class="hero-cta-bar">
+    <div class="wrap">
+      <div class="lancamento">📖 Novo livro · Lançamento <span class="dia">28 de junho</span></div>
+      <div class="hero-cta">
+        <a class="btn btn-amazon" href="https://a.co/d/0jaIVvAI" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.045 18.02c.072-.116.187-.124.348-.022 3.636 2.11 7.594 3.166 11.87 3.166 2.852 0 5.668-.533 8.447-1.595l.315-.14c.138-.06.234-.1.293-.13.226-.088.39-.046.493.13.1.174.046.336-.16.484-.262.19-.6.41-1.006.654-1.244.743-2.64 1.316-4.185 1.726a17.617 17.617 0 01-4.473.612c-2.342 0-4.555-.392-6.636-1.175-2.082-.783-3.943-1.89-5.58-3.317-.092-.077-.138-.15-.138-.218 0-.045.02-.09.06-.135zm6.265-6.092c0-.69.17-1.283.51-1.776.34-.494.806-.866 1.4-1.117.54-.23 1.205-.395 1.997-.494.27-.03.71-.07 1.32-.12v-.252c0-.633-.07-1.06-.207-1.28-.21-.3-.54-.45-.99-.45h-.12c-.33.03-.616.134-.856.313-.24.18-.394.43-.46.748-.044.2-.143.317-.298.347l-1.72-.214c-.165-.044-.247-.137-.247-.28 0-.03.005-.062.015-.096.165-.87.57-1.513 1.214-1.93.645-.416 1.4-.673 2.264-.77h.36c1.107 0 1.97.286 2.59.86.09.09.174.187.252.29.078.103.14.196.187.28.047.082.088.2.124.347.036.15.062.252.08.31.016.058.03.183.043.375.012.193.02.31.02.353v3.346c0 .24.035.458.105.655.07.196.138.34.205.43l.33.43c.06.09.09.17.09.24 0 .076-.04.144-.12.204-.81.705-1.25 1.087-1.32 1.147-.12.09-.264.1-.434.03a4.4 4.4 0 01-.36-.33l-.214-.24a5.83 5.83 0 01-.224-.302c-.275.39-.62.69-1.036.9-.416.21-.91.314-1.484.314-.78 0-1.42-.24-1.92-.72-.5-.48-.75-1.17-.75-2.07zm2.61-.302c0 .39.097.703.29.94.193.236.456.354.79.354.03 0 .073-.005.127-.015.054-.01.09-.015.106-.015.42-.11.74-.38.96-.81.105-.196.184-.41.236-.64.052-.23.08-.42.083-.566.003-.147.005-.39.005-.726v-.39c-.58 0-1.02.04-1.32.12-.875.24-1.31.658-1.31 1.253zm9.832 6.092c.03-.046.075-.09.135-.135.367-.247.72-.414 1.058-.5.555-.137 1.097-.207 1.626-.207.144 0 .283.01.418.03.69.06 1.103.176 1.24.345.06.09.09.224.09.402v.157c0 .524-.142 1.14-.427 1.85-.285.71-.68 1.282-1.184 1.716-.075.06-.143.09-.203.09-.03 0-.06-.005-.09-.015-.09-.045-.11-.124-.06-.24.225-.526.39-.99.495-1.394.105-.404.158-.74.158-1.005 0-.077-.005-.135-.015-.174-.045-.18-.27-.27-.674-.27-.21 0-.464.015-.764.045-.33.045-.633.09-.91.135-.075.015-.127.022-.157.022-.075 0-.12-.022-.135-.067-.015-.045.005-.105.06-.18z"/></svg>
+          Comprar o novo livro
+        </a>
+        <a class="btn btn-wpp" href="https://wa.me/5532991140968?text=Ol%C3%A1%20Dra.%20Maria%20Aparecida!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413"/></svg>
+          Agendar consulta
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== SOBRE ===== -->
+<section class="sobre">
+  <div class="wrap sobre-grid">
+    <img class="sobre-foto" src="assets/cida-perfil.jpg" alt="Cida Silva, psicóloga clínica">
+    <div>
+      <p class="eyebrow">Quem é Cida Silva</p>
+      <h2 class="titulo">Autoconhecimento não é se encontrar — é se construir</h2>
+      <p>Sou <strong>Dra. Maria Aparecida Pereira Silva</strong>, psicóloga clínica e psicoterapeuta sistêmica com formação em TCC. Mas pode me chamar de <strong>Cida</strong>.</p>
+      <p>Acredito que cada reflexão e cada escolha feita com consciência nos aproxima da nossa versão mais autêntica. Foi com essa convicção que escrevi meu primeiro livro — que se tornou <strong>best-seller na Amazon</strong> — e agora trago uma nova travessia.</p>
+      <p>Em <strong>"Da Casinha de Sapê à Cidade Grande"</strong>, conto a história de Lili: uma jornada sobre coragem, raízes e a força de quem transforma o lugar para onde vai.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LIVRO 2 (DESTAQUE) ===== -->
+<section class="livro2" id="livro">
+  <div class="wrap livro2-grid">
+    <img class="capa" src="assets/livro2.jpg" alt="Capa do livro Da Casinha de Sapê à Cidade Grande — A Travessia de Lili">
+    <div>
+      <p class="eyebrow">📖 Novo lançamento — 28 de junho</p>
+      <h2>Da Casinha de Sapê à Cidade Grande</h2>
+      <div class="sub">A Travessia de Lili</div>
+      <p>Lili sai do interior, da casinha de sapê, e atravessa o caminho até a cidade grande. No meio dessa travessia, ela descobre que tudo o que viveu não é peso — é raiz. E que toda mudança verdadeira começa com um gesto simples: coragem.</p>
+      <p class="frase">"De onde ela veio, ela carrega. Para onde vai, ela transforma. Coragem."</p>
+      <p>Um livro para quem está em transição, para quem sente que precisa mudar e para quem quer reencontrar a própria força.</p>
+      <div class="hero-cta">
+        <a class="btn btn-amazon" href="https://a.co/d/0jaIVvAI" target="_blank" rel="noopener">★ Comprar o livro 2 na Amazon</a>
+        <a class="btn btn-wpp" href="https://wa.me/5532991140968?text=Oi%20Cida!%20Quero%20garantir%20o%20novo%20livro%20%E2%80%9CDa%20Casinha%20de%20Sap%C3%AA%20%C3%A0%20Cidade%20Grande%E2%80%9D." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884"/></svg>
+          Reservar pelo WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DORES ===== -->
+<section class="dores">
+  <div class="wrap center">
+    <p class="eyebrow">Você se identifica?</p>
+    <h2 class="titulo">Talvez você esteja vivendo sua própria travessia</h2>
+    <div class="dores-list">
+      <div class="dor"><span class="check">✓</span><p>Sente que vive "no automático", sem saber exatamente o que quer</p></div>
+      <div class="dor"><span class="check">✓</span><p>Tem emoções que não consegue entender ou controlar</p></div>
+      <div class="dor"><span class="check">✓</span><p>Falta confiança em si nas escolhas do dia a dia</p></div>
+      <div class="dor"><span class="check">✓</span><p>Sabe que algo precisa mudar, mas não sabe por onde começar</p></div>
+      <div class="dor"><span class="check">✓</span><p>Está em uma fase de transição e se sente perdido(a)</p></div>
+      <div class="dor"><span class="check">✓</span><p>Quer crescer, mas se sabota antes mesmo de tentar</p></div>
+    </div>
+    <p class="fechamento">Se respondeu sim a alguma delas — este livro é para você.</p>
+  </div>
+</section>
+
+<!-- ===== TRANSFORMAÇÃO ===== -->
+<section class="transf">
+  <div class="wrap center">
+    <p class="eyebrow">O que essa leitura desperta</p>
+    <h2 class="titulo">Uma jornada de coragem, consciência e transformação</h2>
+    <div class="transf-grid" style="text-align:left">
+      <div class="card"><div class="icon">🌱</div><h3>Reconheça suas raízes</h3><p>Entenda que de onde você veio não é peso — é força que você carrega para a próxima etapa.</p></div>
+      <div class="card"><div class="icon">🧭</div><h3>Saia do automático</h3><p>Aprenda a agir com intenção e propósito, em vez de repetir padrões sem perceber.</p></div>
+      <div class="card"><div class="icon">💛</div><h3>Encontre coragem</h3><p>Toda travessia exige um primeiro passo. Descubra como dar o seu, mesmo com medo.</p></div>
+      <div class="card"><div class="icon">🌳</div><h3>Construa sua melhor versão</h3><p>Transforme desconforto em crescimento real e floresça com raízes sólidas.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LIVRO 1 / AUTORIDADE ===== -->
+<section class="livro1">
+  <div class="wrap livro1-grid">
+    <div class="livro1-texto">
+      <p class="eyebrow">★ O best-seller que começou tudo</p>
+      <h2 class="titulo">Do Automatismo à Consciência</h2>
+      <p><em>Quando a Insatisfação Gera Mudança</em></p>
+      <p>O primeiro livro de Cida Silva, <strong>best-seller na Amazon</strong>, guia o leitor por uma jornada prática e reflexiva para entender os próprios padrões, tomar decisões conscientes e viver com mais propósito.</p>
+      <p>Quando a insatisfação bate na porta, ela pode ser um chamado para a mudança. Leia o livro que já transformou a vida de milhares de leitores.</p>
+      <a class="btn btn-musgo" href="https://a.co/d/0bCSubS1" target="_blank" rel="noopener">★ Conhecer o livro 1 na Amazon</a>
+    </div>
+    <img class="capa" src="assets/livro1.jpg" alt="Capa do livro Do Automatismo à Consciência">
+  </div>
+</section>
+
+<!-- ===== DEPOIMENTOS ===== -->
+<section class="depo">
+  <div class="wrap">
+    <h2 class="titulo">O que os leitores dizem</h2>
+    <div class="depo-grid">
+      <div class="depo-card"><span class="aspas">"</span><p>Estou ansiosa aguardando o meu livro chegar. Obrigada!</p><div class="autor">— Arivinagre</div></div>
+      <div class="depo-card"><span class="aspas">"</span><p>Tenho certeza que esse livro tá muito rico.</p><div class="autor">— Fátima Pereira</div></div>
+      <div class="depo-card"><span class="aspas">"</span><p>Senti falta de beber dos seus conhecimentos.</p><div class="autor">— Norberto F., Psicoterapeuta</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA FINAL ===== -->
+<section class="final">
+  <div class="wrap">
+    <h2>Pronta para começar sua travessia?</h2>
+    <p>Se você chegou até aqui, uma parte de você já sabe que é hora de olhar para dentro e dar o primeiro passo. Garanta o novo livro ou fale diretamente com a Cida.</p>
+    <div class="final-cta">
+      <a class="btn btn-wpp" href="https://wa.me/5532991140968?text=Ol%C3%A1%20Dra.%20Maria%20Aparecida!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884"/></svg>
+        Agendar consulta
+      </a>
+      <a class="btn btn-outline" href="https://a.co/d/0jaIVvAI" target="_blank" rel="noopener">Conhecer o novo livro</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== RODAPÉ ===== -->
+<footer>
+  <div class="wrap">
+    <div class="nome">Dra. Maria Aparecida (Cida) Silva</div>
+    <div class="cargo">Psicóloga Clínica · Psicoterapeuta Sistêmica e TCC · Autora Best-Seller</div>
+    <a class="insta" href="https://instagram.com/cidasilva.psi" target="_blank" rel="noopener">📷 @cidasilva.psi</a>
+    <p style="margin-top:20px;font-size:.82rem;color:#888">© 2026 Maria Aparecida Pereira Silva. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<!-- WhatsApp flutuante -->
+<a class="wpp-float" href="https://wa.me/5532991140968?text=Ol%C3%A1%20Dra.%20Maria%20Aparecida!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" aria-label="Agendar consulta no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413"/></svg>
+</a>
+
+</body>
+</html>
